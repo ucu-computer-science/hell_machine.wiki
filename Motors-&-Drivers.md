@@ -1,0 +1,2 @@
+There are two types of motors inside: four Brushless DC motors inside wheels and two DC motors for turning the front and back will-pairs independently. Motors inside wheels are just simple BLDC from the hoverboard.
+And [here](http://www.handsontec.com/dataspecs/L298N%20Motor%20Driver.pdf) is the datasheet for the driver used to rotate the motor.
