@@ -8,17 +8,7 @@ We started our work with the help of our teacher Oleg Farenyuk. Firstly our Car 
 ## First try
 As I have mentioned, our first try was on the first driver for 12V. Here you can view the [result](https://www.youtube.com/watch?v=lqymeNPksB4)
 ___
-## TODO:
-|Until the presentation|Until the end of semester|Until the end of the year|
-|-|-|-|
-|describe the problem with the car| | |
-|describe what we have done| | |
-| make a short description of our responsibilities for the future|finish the first part | |
-|make wheels rotate|make Car work on drivers|make the Car move. every motor have to be independent.|
-| |make wheels to turn right-left|create software for the Car to rotate back and front wheels independantly|
-|make the documentation to the Car| the same|the same|
-|make research on sensors|work with sensors(at least two types)|work with all sensors|
-___
+
 ## Description of the problem
 At the Applied Science Faculty at Ukrainian Catholic University, we have a Car project. Previous year students started doing it in the SoftServe company, but the process stack on first steps, so teachers decided to relocate it to the University. Now we with Yura are working on it.
 ___
@@ -31,25 +21,9 @@ ___
 - Changed one driver (explode previous one).
 - Understood for sure how does the Car works.
 ___
-## Documentation for the Car
 ### How is it looks like:
 It looks pretty close to the new Tesla track :) without any taste in "front-end" but with strong possibilities in "back-end."
-![]()
-### What is inside:
-#### Motors & Drivers:
-There are two types of motors inside: four Brushless DC motors inside wheels and two DC motors for turning the front and back will-pairs independently. Motors inside wheels are just simple BLDC from the hoverboard.
-And [here](http://www.handsontec.com/dataspecs/L298N%20Motor%20Driver.pdf) is the datasheet for the driver used to rotate the motor.
-#### Encoders:
-Not supported yet
-#### Logic:
-Not supported yet
-#### Sensors:
-Not supported yet
-#### Power:
-We have two batteries 36V for BLDC motors in the wheels and two batteries 12V for everything else.
-#### Magic things(in plans to understand)
-Not supported yet
-___
+
 # ROS
 We started working with the Robotic Operation System
 
