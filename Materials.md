@@ -1,5 +1,7 @@
-| Full Name of the Device | Short Name | Count | Image | Datasheet | Voltage, V | Ampers, A | Power, W | Description
-| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+# Table of used Materials
+
+|Full Name of the Device|Short Name|Count|Image|Datasheet|Voltage, V|Ampers, A|Power, W|Description|
+| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 |||||||||
 | Motors | | | | | | | | |
 |36V 350W Hub Motor Wheel Tire 6.5" |motor-whils|4| [img_1](https://drive.google.com/file/d/1Kapec0OzHiYDXAnmhQZAG1DvpVOXGChs/view?usp=sharing), [img_2](https://drive.google.com/open?id=1CRQQFzBq1NPr0J0lOa_jxyR3thWnnmeJ)|[shop_ref_1](https://www.aliexpress.com/item/32850540959.html) | 36 | | 350 | "200 x 90 YX-Z07-10", "ALBC36V1608050273" writen on the whil
