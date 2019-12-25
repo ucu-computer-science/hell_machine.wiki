@@ -10,7 +10,7 @@
 | ? | compresor/pomp motor | 1 | [img_1](https://drive.google.com/file/d/1lz5btdFXSQg-QYlgCLjeIv_JSQ2vp5PL/view?usp=sharing) [img_2](https://drive.google.com/file/d/16URsR01uV6PBYPmCXTy7b7k9z9vNmMA9/view?usp=sharing)|  | 12 | ? | ? |
 |||||||||
 | Drivers |  |  |  |  |  |  |  |
-| L298N | 12V driver | 2 | [img_1](https://drive.google.com/open?id=10NxLHP8lnPsOJ8ap55rhr5bX6O1nyi3n) | [usage_scheme](https://drive.google.com/file/d/1bs3LVKG1BBhkf721MXtF-s7gHCKa0wCa/view?usp=sharing) [shop_ref_1](http://www.handsontec.com/dataspecs/L298N%20Motor%20Driver.pdf) |  |  |  | for will-rotation motor
+| L298N | 12V driver | 2 | [img_1](https://drive.google.com/open?id=10NxLHP8lnPsOJ8ap55rhr5bX6O1nyi3n) | [usage_scheme](https://drive.google.com/file/d/1bs3LVKG1BBhkf721MXtF-s7gHCKa0wCa/view?usp=sharing) [shop_ref_1](http://www.handsontec.com/dataspecs/L298N%20Motor%20Driver.pdf) |  |  |  | for wheel-rotation motor
 | BLD-300B | while driver | ? | | [shop_ref](https://ru.aliexpress.com/item/4000235927255.html) | 12-56  V | 15A | 300 |
 | BLDC300W24V | hell driver | ? | | [shop_ref](https://ru.aliexpress.com/item/33001611459.html) | 12-60 V | 16А to 20А | 300 |
 |||||||||
