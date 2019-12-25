@@ -1,4 +1,4 @@
-## Short prehistory
+## Short Prehistory
   This project started even earlier. Our predecessors started to work on this project at [SoftServe](https://www.softserveinc.com/en-us/), but the process stack at first steps, so the University decided to break down this workflow and go on their own at the campus. Now our team is going to finish it as our course project.
 
 ## Begin
@@ -6,3 +6,5 @@
   The first one is a cheap Chinees driver. Due to the datasheet, it should be up to 36V, but an experiment(it exploded) has shown that it was misleading information. For Voltage less then 25V, it was an excellent driver for BLDCs. A short success [video](https://www.youtube.com/watch?v=lqymeNPksB4) with this driver under 12V.<br><br>
   Working up with the second driver, we encounter difficulties with finding out: how to work with them. After much research, we finally find some "datasheets" and guidelines to similar drivers, but unfortunately, we find out that our driver did not work.
 
+## Second Phase
+**TODO:** write the short description of the workflow with the will rotation mechanism (problems and new scheme), the third type of drivers...
