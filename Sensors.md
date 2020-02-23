@@ -1,3 +1,6 @@
+:TODO
+add other sensors description
+
 ## Time-of-flight sensor VL53L0
 
 https://www.st.com/en/imaging-and-photonics-solutions/vl53l0x.html
