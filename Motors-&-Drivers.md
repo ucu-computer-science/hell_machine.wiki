@@ -1,2 +1,8 @@
 There are two types of motors inside: four Brushless DC motors inside wheels and two DC motors for turning the front and back wheel-pairs independently. Motors inside wheels are just simple BLDC from the hoverboard.
-And [here](http://www.handsontec.com/dataspecs/L298N%20Motor%20Driver.pdf) is the datasheet for the driver used to rotate the motor.
+
+#### BLDC motors
+Motors inside wheels. Their features are easiness of speed and position control and back-signal about their real speed. Halls sensors inside were used for this reason!
+More information is [here](https://en.wikipedia.org/wiki/Brushless_DC_electric_motor).
+
+#### Rotating motors
+Simple DC motor (direct current). We know nothing about it`s rotating, that's why we have encoders near them. 
