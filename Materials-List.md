@@ -15,7 +15,7 @@
 | Controlers |||||||||
 | stm32nucleo H743ZI | stm32 MCU | 1 | [img_1](https://drive.google.com/file/d/1sSJHUWKoCjVEaeKtnf9QpwL2Gzhbzxue/view?usp=sharing) | [datasheet_1](https://datasheet.octopart.com/NUCLEO-H743ZI-STMicroelectronics-datasheet-86677969.pdf), [datasheet_1](https://www.st.com/content/ccc/resource/technical/document/user_manual/98/2e/fa/4b/e0/82/43/b7/DM00105823.pdf/files/DM00105823.pdf/jcr:content/translations/en.DM00105823.pdf) | 3.3 or 7-12 or 5 |  |  |
 |||||||||
-| Bataris |||||||||
+| Batteries |||||||||
 | PL15CLN22P03PK16 | NNC Li-Ion Samsung 36V / 4400mAh | 2 | [img_1](https://drive.google.com/file/d/1JOr4N4o1nmc2Kxcsk7K5U6SAH1tgLZcw/view?usp=sharing) |  | 36 |  |  |
 | LX1270E | Luxeon 12V 7Ah / 20 hR | 1 | [img_1](https://drive.google.com/file/d/1M9biOa6hRF_4wB2pKFRw1_oDxW4xqARw/view?usp=sharing),  [img_2](https://drive.google.com/file/d/17tt-Nxkhv21LOxdt9Et9AK996N3xkn7j/view?usp=sharing) |  | 12 |  |  |
 | VB7-12 | Vinga 12V 7Ah | 1 | [img_1](https://drive.google.com/file/d/14fvgnPkEwSXq7jM_6C-QtkfmeeR6qDhG/view?usp=sharing), [img_2](https://drive.google.com/file/d/14Uorulw75-vO_sQAtNF1lUbvQUxcYLfM/view?usp=sharing) |  | 12 |  |  |
