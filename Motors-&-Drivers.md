@@ -9,3 +9,6 @@ Simple DC motor (direct current). We know nothing about it`s rotating, that's wh
 
 #### BLDC Motor Drivers
 BLD-300B, datasheet [here](http://www.akcesoria-cnc.pl/pdf/bld-300B.pdf)
+
+#### DC Motor drivers
+[HW231](https://www.joom.com/en/products/1522401875133491493-18-1-709-134415096) based on MC33886, [datasheet](https://mil.ufl.edu/projects/gnuman/gnuman_pre2005/spec_sheets/mc33886.pdf)
