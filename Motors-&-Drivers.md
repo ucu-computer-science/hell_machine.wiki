@@ -6,3 +6,6 @@ More information is [here](https://en.wikipedia.org/wiki/Brushless_DC_electric_m
 
 #### Rotating motors
 Simple DC motor (direct current). We know nothing about it`s rotating, that's why we have encoders near them. 
+
+#### BLDC Motor Drivers
+BLD-300B, datasheet [here](http://www.akcesoria-cnc.pl/pdf/bld-300B.pdf)
