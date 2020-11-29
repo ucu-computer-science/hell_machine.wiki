@@ -1,1 +1,0 @@
-We have two batteries 36V for BLDC motors in the wheels and two batteries 12V for everything else.
