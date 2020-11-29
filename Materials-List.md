@@ -1,6 +1,6 @@
-| **# Table of used Materials** | **** | **** | **** |
+| **Table of used Materials** | | | |
 |---|---|---|---|
-| # Components Table |  |  |  |
+| Components Table |  |  |  |
 |  |  |  |  |
 | Full_Name_of_the_Device | Short_Name | Datashit | Shop ref |
 | ----------------------- | ---------- | -------- |  |
@@ -26,3 +26,6 @@
 | BNO080 | reading rotation and acceleration data | [datasheet](https://cdn.sparkfun.com/assets/1/3/4/5/9/BNO080_Datasheet_v1.3.pdf) |  |
 | LPD3806-600BM-G5-24C) | Rotary Encoder | [datsheet](https://dutch.alibaba.com/product-detail/new-and-original-incremental-rotary-encoder-lpd3806-600bm-g5-24c-ab-two-phase-600ppr-diameter-38mm-shaft-6mm-60781883725.html) |  |
 | SEN0208 | Weather‐proof Ultrasonic Sensor with Separate Probe SKU | [datasheet](https://media.digikey.com/pdf/Data%20Sheets/DFRobot%20PDFs/SEN0208_Web.pdf) |  |
+|  |  |  |  |
+| Buttons |  |  |  |
+| QY603 | Button | [datasheet](http://switches-sensors.zf.com/cherrydownloads/cherry_rocker.pdf) | [shop_ref](https://radiokomponent.com.ua/product/pereklyuchatel-klavishnyy-kcd3-qy603-t125-on-off-on-3p-15a-250v/) |
